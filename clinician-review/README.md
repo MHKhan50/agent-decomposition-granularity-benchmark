@@ -1,6 +1,6 @@
 # Clinician review of the cases
 
-**Reviewer:** Maryam Khalid, physiotherapist (Doctor of Physical Therapy), November 2026, after the model runs. She is married to the author.
+**Reviewer:** Maryam Khalid, physiotherapist (Doctor of Physical Therapy), November 2026, after the model runs. She is a co-author.
 
 **What she checked:** all 32 cases (16 independent, 16 chained), English and Roman Urdu note side by side with the expected form values, Y/N per question plus a comment in her own words.
 
