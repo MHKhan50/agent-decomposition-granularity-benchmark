@@ -77,6 +77,12 @@ What the run shows:
 
 The test of the fee explanation is a rerun with the field described as "before any discount"; that is planned and not part of these results.
 
+![Field accuracy by decomposition granularity](paper/figures/fig_accuracy.png)
+
+![Fee field accuracy](paper/figures/fig_fee.png)
+
+![Time per form](results/chart_time_per_form.png)
+
 ## Clarified fee rerun (optional)
 
 The main loss on chained forms traced to the field "fee per session", which did not say "before any discount".
