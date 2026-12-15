@@ -200,7 +200,16 @@ Splitting multiplied the prompt the model had to read, because every sub-call re
 on English independent forms, prompt length grew from about 1,100 characters in one call to about 5,600 across eight,
 and summed time from 5.9 to 18.5 seconds. If the eight calls ran in parallel the slowest would take 4.2 seconds, a
 modest saving over one call. For chained forms there is no parallel saving, because each sub-call waits for the
-previous one: eight calls took 24.9 seconds against 7.7 for one.
+previous one: eight calls took 24.9 seconds against 7.7 for one. Figure~\ref{fig:cost} shows both costs for the two models.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig_cost.pdf}
+  \caption{Cost of splitting, English notes, mean per form. Left and centre: summed time of all sub-calls, the ideal
+  parallel time for independent forms (slowest sub-call), and the sequential time for chained forms. Right: prompt
+  characters read per form for \code{llama3.1:8b} (blue: independent; red: chained).}
+  \label{fig:cost}
+\end{figure}
 
 \section{Discussion}
 
