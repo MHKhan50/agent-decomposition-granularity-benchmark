@@ -141,3 +141,11 @@ The cases are template-written and invented, 32 per model and language, so inter
 Software (code, notebooks, results): [doi:10.5281/zenodo.24167596](https://doi.org/10.5281/zenodo.24167596).
 
 See `CITATION.cff`. Code is under the MIT licence (`LICENSE`).
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
+
+**Maryam Khalid**
