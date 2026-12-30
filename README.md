@@ -126,6 +126,11 @@ A physiotherapist checked all 32 cases after the runs: all expected values corre
 
 The cases are template-written and invented, 32 per model and language, so intervals are wide and the findings may not carry over to real clinic notes. Two small models on one Mac are not a general result. See `docs/LIMITATIONS.md` for the full list.
 
+## Datasets, models and demos
+
+- Dataset (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/clinic-task-decomposition-english-and-roman-urdu>
+- Dataset (Hugging Face): <https://huggingface.co/datasets/MHkhan50/clinic-task-decomposition>
+
 ## Citation and licence
 
 ```bibtex
